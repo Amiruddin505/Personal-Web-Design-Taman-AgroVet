@@ -1,0 +1,249 @@
+/* =========================
+   GLOBAL STYLE
+========================= */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma f;
+  background: linear-gradient(to bottom, #D0E7D1, #f4fbf4);
+}
+
+/* =========================
+   NAVBAR (SEMUA PAGE)
+========================= */
+.navbar {
+  background: rgba(0,0,0,0.55);
+  border: none;
+  margin-bottom: 0;
+  padding: 5px;
+}
+
+.navbar .navbar-nav {
+  float: none;
+  text-align: center;
+}
+
+.navbar .navbar-nav > li {
+  float: none;
+  display: inline-block;
+}
+
+.navbar .navbar-nav > li > a {
+  color: white !important;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding: 20px 18px;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.navbar .navbar-nav > li > a:hover {
+  color: #a5d6a7 !important;
+}
+
+.navbar .navbar-nav > .active > a {
+  
+  color: #a5d6a7 !important;
+  border-bottom: 2px solid #a5d6a7;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+  background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.8));
+  background: url('susu.jpg');                  
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: rgba(0,0,0,0.8);
+
+  color: white;
+  text-align: center;
+
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: -20px;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+.hero p {
+  text-align: center;
+  margin-left: 300px;
+  margin-right: 300px;
+  font-size: 30px;
+}
+
+
+/* BUTTON */
+.hero a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #2e7d32;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero a:hover {
+  background: #1b5e20;
+}
+
+/* =========================
+   BRAND
+========================= */
+.brand {
+  text-align: center;
+  font-size: 34px;
+  font-weight: bold;
+  padding: 20px 0;
+  color: #2c7a2c;
+}
+
+.address-bar {
+  text-align: center;
+  padding-bottom: 15px;
+  color: #555;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+.about,
+.experience,
+.job,
+.location {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* TITLES */
+.about h2,
+.experience h2,
+.job h2,
+.location h2 {
+  font-size: 50px;
+  color: #2c7a2c;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* =========================
+   BOX STYLE
+========================= */
+.about-box,
+.content-box,
+.job-box {
+  background: #fff;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 40px 100px;
+  border-radius: 25px;
+  box-shadow: 0 15px 25px rgba(0,0,0,0.08);
+  border-top: 6px solid #2c7a2c;
+  transition: 0.3s;
+}
+
+.content-box p {
+  font-size: 25px;
+  text-align: justify;
+}
+
+.about-box:hover,
+.content-box:hover,
+.job-box:hover {
+  transform: translateY(-5px);
+}
+
+/* ABOUT GRID */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* JOB IMAGE */
+.job-box img {
+  width: 250px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 25px;
+  text-align: justify;
+}
+
+.job h3 {
+  font-size: 60px;
+}
+
+.job-box li {
+  font-size: 25px;
+  text-align: justify;
+
+}
+
+/* =========================
+   BUTTON FIX COLOR GREEN
+========================= */
+.hero a {
+  background: #2e7d32;
+}
+
+.hero a:hover {
+  background: #1b5e20;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  background: #2c7a2c;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 40px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width:600px){
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .about-box,
+  .content-box,
+  .job-box {
+    padding: 20px;
+  }
+}
+
+.navbar .navbar-nav {
+  float: none;
+  text-align: center;
+}
+
+.navbar .navbar-nav > li {
+  float: none;
+  display: inline-block;
+}
